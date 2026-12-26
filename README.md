@@ -69,7 +69,7 @@ Then open the Termux:X11 app.
 You can also use VNC instead:
 
 ```bash
-vncserver :1
+vncserver :0
 ```
 
 # Warnings
