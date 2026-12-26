@@ -15,7 +15,7 @@ echo -e "\e[1;34m[*] Iniciando configuración del entorno...\e[0m\n"
 for pkgs in  ${_pkgs[@]}; do
     spin -t "Instalando [ $pkgs ] ...." \
         --color=82 \
-        --cmd="apt install -y $pkgs" \
+        --cmd="$PREFIX/bin/apt install -y $pkgs" \
         -q \
         --result \
         -s "Instalando [$pkgs] "
