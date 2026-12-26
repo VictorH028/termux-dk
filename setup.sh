@@ -5,7 +5,7 @@ set -e
 _pkgs=(bc bmon calcurse curl dbus desktop-file-utils exo feh fontconfig-utils fsmon \
         geany git gtk2 gtk3 htop imagemagick jq  man mpc mpd mutt ncmpcpp \
         ncurses-utils netsurf  openbox openssl-tool polybar pulseaudio ranger rofi \
-        startup-notification termux-api termux-x11-nightly thunar tigervnc vim wget \
+        startup-notification termux-api termux-x11-nightly thunar tigervnc  wget \
         xarchiver xbitmaps xcompmgr xfce4-settings xfce4-terminal xmlstarlet \
         xorg-font-util xorg-xrandr xorg-xrdb)
 
