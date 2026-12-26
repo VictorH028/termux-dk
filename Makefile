@@ -4,7 +4,7 @@ OS := $(shell uname)
 #  
 PREFIX := $(shell echo $$PREFIX)
 FILE := $(PREFIX)/etc/apt/sources.list.d/demon-termux-packages.list
-URL := https://raw.githubusercontent.com/VictorH028/victorh028.github.io/refs/heads/main/key/demon-termux-packages.list
+URL := https://raw.githubusercontent.com/VictorH028/victorh028.github.io/gh-pages/key/demon-termux-packages.list
 
 # Objetivo por defecto
 all: check_key check_os run_setup
